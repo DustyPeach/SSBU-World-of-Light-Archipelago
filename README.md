@@ -186,5 +186,8 @@ Use `/manuel <location name>` in the client.
 - **[ARCropolis](https://github.com/Raytwo/ARCropolis)** / **Skyline**, which load the mod and the plugin.
 - The Smash Ultimate modding community.
 
+## AI disclosure
+This project was built with heavy use of generative AI. See [AI_DISCLOSURE.md](AI_DISCLOSURE.md) for details.
+
 ## Disclaimer
 This is an unofficial fan project. It is not affiliated with or endorsed by Nintendo, Bandai Namco or Sora Ltd. No game files are distributed: you must own your own copy of *Super Smash Bros. Ultimate*.
